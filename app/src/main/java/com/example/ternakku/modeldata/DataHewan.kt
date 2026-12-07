@@ -14,3 +14,13 @@ data class DataHewan(
     val harga: Int,
     val status: String = "tersedia"
 )
+// Body yang dikirim saat tambah & edit hewan (tanpa id)
+@Serializable
+data class HewanRequest(
+    val nama: String,
+    val jenis: String,
+    @SerialName("tanggal_lahir")
+    val tanggalLahir: String,
+    val harga: Int,
+    val status: String
+)
