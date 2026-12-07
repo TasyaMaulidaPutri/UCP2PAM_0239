@@ -8,7 +8,11 @@ data class LoginRequest(
     val email: String,
     val password: String
 )
-
-
-
+// Body POST /auth/register
+@Serializable
+data class RegisterRequest(
+    val username: String,
+    val email: String,
+    val password: String
+)
 
