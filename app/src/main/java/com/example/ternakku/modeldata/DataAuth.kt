@@ -31,3 +31,8 @@ data class LoginResponse(
 data class ErrorItem(
     val msg: String = ""
 )
+@Serializable
+data class ErrorResponse(
+    val message: String? = null,
+    val errors: List<ErrorItem>? = null
+)
