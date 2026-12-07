@@ -24,3 +24,10 @@ data class HewanRequest(
     val harga: Int,
     val status: String
 )
+
+@Serializable
+data class ResponseListHewan(
+    val success: Boolean = false,
+    val message: String = "",
+    val data: List<DataHewan> = listOf()
+)
