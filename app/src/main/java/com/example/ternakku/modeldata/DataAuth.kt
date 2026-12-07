@@ -21,5 +21,10 @@ data class DataUser(
     val id: String = "",
     val username: String = ""
 )
-
+@Serializable
+data class LoginResponse(
+    val message: String = "",
+    val token: String = "",
+    val user: DataUser? = null
+)
 
