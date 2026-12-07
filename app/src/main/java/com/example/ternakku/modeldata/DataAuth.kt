@@ -27,4 +27,7 @@ data class LoginResponse(
     val token: String = "",
     val user: DataUser? = null
 )
-
+@Serializable
+data class ErrorItem(
+    val msg: String = ""
+)
