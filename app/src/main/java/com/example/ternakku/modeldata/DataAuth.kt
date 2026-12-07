@@ -16,3 +16,10 @@ data class RegisterRequest(
     val password: String
 )
 
+@Serializable
+data class DataUser(
+    val id: String = "",
+    val username: String = ""
+)
+
+
