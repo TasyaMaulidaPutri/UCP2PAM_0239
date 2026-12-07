@@ -26,8 +26,8 @@ data class HewanRequest(
 )
 
 @Serializable
-data class ResponseListHewan(
+data class ResponseSatuHewan(
     val success: Boolean = false,
     val message: String = "",
-    val data: List<DataHewan> = listOf()
+    val data: DataHewan
 )
