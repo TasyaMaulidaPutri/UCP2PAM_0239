@@ -26,7 +26,12 @@
     <string name="required_filed">*wajib diisi</string>
     <string name="btn_submit">Simpan</string>
 
-
+    <!-- Detail -->
+    <string name="nama1">Nama</string>
+    <string name="jenis1">Jenis</string>
+    <string name="tanggal1">Tanggal Lahir</string>
+    <string name="harga1">Harga</string>
+    <string name="status1">Status</string>
 
 
 
