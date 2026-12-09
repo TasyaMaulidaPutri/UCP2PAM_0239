@@ -38,6 +38,9 @@
     <string name="detail_hewan">Detail Hewan</string>
     <string name="edit_hewan">Edit Hewan</string>
 
-
+    <!-- Search -->
+    <string name="cari_hewan">Cari nama atau jenis hewan</string>
+    <string name="hapus_pencarian">Hapus pencarian</string>
+    <string name="tidak_ditemukan">Tidak ada hewan yang cocok dengan \"%1$s\"</string>
 
 </resources>
