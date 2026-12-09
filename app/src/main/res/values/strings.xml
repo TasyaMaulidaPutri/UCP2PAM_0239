@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">TernakKU</string>
+    <string name="back">Kembali</string>
+
+    <!-- Login & Register -->
+    <string name="login">Login</string>
+    <string name="register">Daftar Akun</string>
+    <string name="logout">Logout</string>
+    <string name="login_subjudul">Masuk untuk mengelola data ternak</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="lihat_password">Lihat password</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar</string>
+    <string name="aturan_register">Username min. 3 karakter tanpa spasi, password min. 8 karakter</string>
+    <string name="register_berhasil">Registrasi berhasil, silakan login</string>
+
+
+
+
+
+
+
 </resources>
