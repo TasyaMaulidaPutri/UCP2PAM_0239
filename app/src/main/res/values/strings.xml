@@ -33,6 +33,10 @@
     <string name="harga1">Harga</string>
     <string name="status1">Status</string>
 
+    <!-- Judul halaman -->
+    <string name="entry_hewan">Tambah Hewan</string>
+    <string name="detail_hewan">Detail Hewan</string>
+    <string name="edit_hewan">Edit Hewan</string>
 
 
 
